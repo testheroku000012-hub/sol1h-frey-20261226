@@ -15,7 +15,8 @@
 // the full window versus buy-and-hold's -8.59%; over rolling 72-hour
 // windows median excess +2.82% versus buy-and-hold, beating it in 68%
 // of windows, worst window -2.21%.
-// Deterministic: decisions depend only on bar contents.
+// Deterministic: decisions depend only on bar contents, never on
+// wall-clock time, randomness, or anything outside the bar stream.
 
 import { BPS, runBars, type BarsState, type BuyInput, type OrderInput } from './vendor/makefun-bars.ts';
 
